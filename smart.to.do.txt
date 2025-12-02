@@ -1,0 +1,117 @@
+tasks = []   
+habits = {}  
+
+
+
+def add_task():
+    task = input("Enter task: ")
+    tasks.append({"task": task, "done": False})
+    print("Task added:", task)
+
+
+def view_tasks():
+    print("\n=== YOUR TASKS ===")
+    if not tasks:
+        print("No tasks.")
+        return
+    for i, t in enumerate(tasks):
+        status = " Done" if t["done"] else " Not Done"
+        print(f"{i+1}. {t['task']} --> {status}")
+
+
+def mark_task_done():
+    view_tasks()
+    if not tasks:
+        return
+    num = int(input("Enter task number to mark done: ")) - 1
+    if 0 <= num < len(tasks):
+        tasks[num]["done"] = True
+        print(" Completed:", tasks[num]["task"])
+    else:
+        print("Invalid number")
+
+
+
+
+def add_habit():
+    habit = input("Enter habit to track: ")
+    if habit not in habits:
+        habits[habit] = 0
+        print(" Habit added:", habit)
+    else:
+        print("Habit already exists.")
+
+
+def view_habits():
+    print("\n=== YOUR HABITS ===")
+    if not habits:
+        print("No habits yet.")
+        return
+    for h, s in habits.items():
+        print(f"{h} → Streak: {s} days")
+
+
+def mark_habit_done():
+    view_habits()
+    if not habits:
+        return
+    habit = input("Enter habit name: ")
+    if habit in habits:
+        habits[habit] += 1
+        print(f" Streak increased: {habit} = {habits[habit]} days")
+    else:
+        print("Habit not found.")
+
+
+
+def wellness_insight():
+
+
+ 
+    if tasks:
+        completed = sum(1 for t in tasks if t["done"])
+        pct = (completed / len(tasks)) * 100
+    else:
+        pct = 0
+
+
+    max_streak = max(habits.values()) if habits else 0
+
+    if pct == 100 and max_streak >= 3:
+        print("Excellent! Very disciplined!")
+    elif pct >= 50 or max_streak >= 2:
+        print(" Good progress!")
+    else:
+        print(" Start small! Complete one task today.")
+
+    print(f"Tasks Completed: {pct:.2f}%")
+    print(f"Best Habit Streak: {max_streak} days")
+
+
+
+
+while True:
+    print("\n=== MENU ===")
+    print("1. Add Task")
+    print("2. View Tasks")
+    print("3. Mark Task Done")
+    print("4. Add Habit")
+    print("5. View Habits")
+    print("6. Mark Habit Done")
+    print("7. Get Daily Wellness Insight")
+    print("8. Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1": add_task()
+    elif choice == "2": view_tasks()
+    elif choice == "3": mark_task_done()
+    elif choice == "4": add_habit()
+    elif choice == "5": view_habits()
+    elif choice == "6": mark_habit_done()
+    elif choice == "7": wellness_insight()
+    elif choice == "8":
+        print("Goodbye! Stay productive!")
+        break
+    else:
+        print("Invalid choice.")

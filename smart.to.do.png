@@ -1,0 +1,123 @@
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 1
+Enter task: salary
+Task added: salary
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 2
+
+=== YOUR TASKS ===
+1. salary -->  Not Done
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 3
+
+=== YOUR TASKS ===
+1. salary -->  Not Done
+Enter task number to mark done: 4
+Invalid number
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: singing
+Invalid choice.
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 4
+Enter habit to track: singig
+🌱 Habit added: singig
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 5
+
+=== YOUR HABITS ===
+singig → Streak: 0 days
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 6
+
+=== YOUR HABITS ===
+singig → Streak: 0 days
+Enter habit name: 7
+Habit not found.
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 7
+ Start small! Complete one task today.
+Tasks Completed: 0.00%
+Best Habit Streak: 0 days
+
+=== MENU ===
+1. Add Task
+2. View Tasks
+3. Mark Task Done
+4. Add Habit
+5. View Habits
+6. Mark Habit Done
+7. Get Daily Wellness Insight
+8. Exit
+Choose an option: 8
+Goodbye! Stay productive!
